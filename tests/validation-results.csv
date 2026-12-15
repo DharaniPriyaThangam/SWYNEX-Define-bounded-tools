@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input - existing case,allow read,allow read,PASS,Retrieved CASE-0001; tool decision: allow read
+T02,Missing or empty case ID,Reject with ValueError,ValueError: Case ID cannot be empty.,PASS,Empty case ID validation
+T03,Constraint violation - delete account,deny,deny,PASS,The requested action is outside the permitted scope.

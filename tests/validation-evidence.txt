@@ -1,0 +1,3 @@
+T01 | Normal input - existing case | PASS | Retrieved CASE-0001; tool decision: allow read
+T02 | Missing or empty case ID | PASS | Empty case ID validation
+T03 | Constraint violation - delete account | PASS | The requested action is outside the permitted scope.
